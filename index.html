@@ -1,318 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-
-<!-- SEO META TAGS -->
-<title>TechCare IT Solutions | IT Maintenance & Embedded Systems</title>
-<meta name="description" content="Professional IT maintenance, GPS vehicle tracking, surveillance camera systems, and embedded solutions for organizations.">
-<meta name="keywords" content="IT maintenance, GPS tracking, surveillance cameras, embedded systems, PC repair, IoT">
-<meta name="author" content="TechCare IT Solutions">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<style>
-:root{
-  --bg:#f4f6f8;
-  --text:#111;
-  --card:#ffffff;
-  --primary:#0a2540;
-  --accent:#00d4ff;
-}
-body.dark{
-  --bg:#020617;
-  --text:#e5e7eb;
-  --card:#0f172a;
-  --primary:#020617;
-}
-*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;}
-body{background:var(--bg);color:var(--text);transition:.3s}
-section{padding:70px 20px;max-width:1200px;margin:auto}
-h2{text-align:center;margin-bottom:40px;font-size:32px}
-
-/* NAVBAR */
-header{background:var(--primary);position:sticky;top:0;z-index:1000}
-nav{display:flex;justify-content:space-between;align-items:center;padding:15px 20px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:bold;font-size:20px}
-.logo img{height:40px;width:40px;border-radius:6px;object-fit:cover}
-.menu{display:none;flex-direction:column;background:var(--primary)}
-.menu a{color:#fff;padding:15px;text-decoration:none;border-top:1px solid rgba(255,255,255,.1)}
-.menu a:hover{background:rgba(255,255,255,.1)}
-.hamburger{color:#fff;font-size:26px;cursor:pointer}
-@media(min-width:768px){
-  .hamburger{display:none}
-  .menu{display:flex!important;flex-direction:row;background:none}
-  .menu a{border:none}
-}
-
-/* HERO */
-.hero{
-  background:linear-gradient(to right,#020617,#0a2540);
-  color:#fff;text-align:center;padding:120px 20px
-}
-.hero img{height:80px;margin-bottom:20px;border-radius:10px}
-.hero h2{font-size:40px}
-.hero p{max-width:700px;margin:20px auto}
-.btn{
-  background:var(--accent);color:#000;padding:12px 25px;
-  border-radius:5px;text-decoration:none;font-weight:bold
-}
-
-/* GRID / CARDS */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
-.card{
-  background:var(--card);padding:25px;border-radius:10px;
-  box-shadow:0 10px 20px rgba(0,0,0,.1);
-  opacity:0;transform:translateY(40px);transition:.6s
-}
-.card.show{opacity:1;transform:none}
-.card img{
-  width:100%;height:180px;object-fit:cover;
-  border-radius:8px;margin-bottom:15px
-}
-
-/* PRICING */
-.price{font-size:32px;color:var(--accent);margin:15px 0}
-
-/* FLOAT BUTTONS */
-.float{
-  position:fixed;right:20px;padding:12px 16px;border-radius:50px;
-  color:#fff;font-weight:bold;text-decoration:none;z-index:999
-}
-.whatsapp{bottom:80px;background:#25d366}
-.email{bottom:20px;background:#2563eb}
-
-/* FOOTER */
-footer{background:var(--primary);color:#fff;text-align:center;padding:20px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChessPro Online</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333;}
+    a {text-decoration: none; color: inherit;}
+    header {position: fixed; width: 100%; top:0; background: rgba(30,30,30,0.95); color: #fff; z-index: 1000; box-shadow: 0 2px 8px rgba(0,0,0,0.2);}
+    header nav {display: flex; justify-content: center; padding: 15px 0;}
+    header nav a {margin: 0 20px; font-weight: bold; transition: color 0.3s;}
+    header nav a:hover {color: #ffdd57;}
+    section {padding: 100px 20px 60px; max-width: 1200px; margin: auto;}
+    .hero {background: linear-gradient(to right, #1f1f1f, #222222); color: #fff; text-align: center; padding: 150px 20px 100px;}
+    .hero h1 {font-size: 3em; margin-bottom: 20px;}
+    .hero p {font-size: 1.3em; margin-bottom: 30px;}
+    .btn {background-color: #ffdd57; color: #222; padding: 12px 30px; border-radius: 30px; font-weight: bold; transition: 0.3s; display: inline-block;}
+    .btn:hover {background-color: #ffc107;}
+    h2 {text-align: center; margin-bottom: 50px; font-size: 2.5em; color: #222;}
+    .cards {display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;}
+    .card {background: #fff; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); padding: 30px; flex: 1 1 280px; transition: transform 0.3s, box-shadow 0.3s;}
+    .card:hover {transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.25);}
+    .card h3 {margin-bottom: 15px; color: #222;}
+    .card p {font-size: 0.95em;}
+    footer {background-color: #1e1e1e; color: #fff; text-align: center; padding: 30px 0; margin-top: 50px;}
+    #demoChess {display: flex; justify-content: center; margin-top: 30px;}
+    .chessboard {width: 320px; max-width: 90%; border: 2px solid #222; border-radius: 10px;}
+    html {scroll-behavior: smooth;}
+  </style>
 </head>
-
 <body>
 
 <header>
-<nav>
-  <div class="logo">
-    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7" alt="TechCare IT Logo">
-    <span>TechCare IT</span>
-  </div>
-
-  <div class="hamburger" onclick="toggleMenu()">☰</div>
-
-  <div class="menu" id="menu">
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#embedded">Embedded</a>
-    <a href="#pricing">Pricing</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#tournaments">Tournaments</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#demo">Demo</a>
     <a href="#contact">Contact</a>
-    <a href="#" onclick="toggleDark()">🌙</a>
-  </div>
-</nav>
+  </nav>
 </header>
 
-<section class="hero" id="home">
-<img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7" alt="Logo">
-<h2>IT Maintenance & Embedded Systems Experts</h2>
-<p>Professional IT support, GPS vehicle tracking, and surveillance camera solutions.</p>
-<a href="#contact" class="btn">Request a Quote</a>
+<section class="hero">
+  <h1>ChessPro Online</h1>
+  <p>Play, Learn, and Compete. Subscribe to tournaments with Mobile Money or Airtel Money, and win amazing prizes!</p>
+  <a href="#demo" class="btn">Try Demo</a>
 </section>
 
-
-<section id="about">
-  <h2>About TechCare IT</h2>
-
-  <div class="grid">
+<section id="features">
+  <h2>Platform Features</h2>
+  <div class="cards">
     <div class="card">
-      <h3>Who We Are</h3>
-      <p>
-        TechCare IT Solutions is a technology services company providing
-        professional IT maintenance, embedded systems, and smart security
-        solutions for businesses and individuals.
-      </p>
+      <h3>Competitive Tournaments</h3>
+      <p>Players can subscribe to different tournament categories and compete for final prizes or pair and play for double prizes.</p>
     </div>
-
     <div class="card">
-      <h3>What We Do</h3>
-      <p>
-        We deliver reliable PC and network support, organizational IT services,
-        GPS vehicle tracking, surveillance camera systems, and custom embedded
-        and IoT solutions.
-      </p>
+      <h3>Financial Rewards</h3>
+      <p>Win cash prizes securely through Mobile Money or Airtel Money.</p>
     </div>
-
     <div class="card">
-      <h3>Why Choose Us</h3>
-      <p>
-        Our clients trust us for fast response, technical expertise, secure
-        systems, and practical solutions tailored to real operational needs.
-      </p>
+      <h3>Community & Chat</h3>
+      <p>Connect with players, share strategies, and challenge opponents worldwide.</p>
     </div>
   </div>
 </section>
 
-<section id="services">
-<h2>Our Services</h2>
-<div class="grid">
-  <div class="card">
-    <h3>PC & Network Maintenance</h3>
-    <p>Preventive maintenance, troubleshooting, OS installation, upgrades, and secure networking.</p>
-  </div>
-  <div class="card">
-    <h3>Organizational IT Support</h3>
-    <p>Reliable on-site and remote IT services for offices and institutions.</p>
-  </div>
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
-    <h3>Embedded Systems Support</h3>
-    <p>
-      Design, installation, and maintenance of embedded systems including
-      GPS tracking units, surveillance cameras, IoT devices, and custom controllers.
-    </p>
-  </div>
-</div>
-</section>
-
-
-<section id="team">
-  <h2>Meet Our Team</h2>
-
-  <div class="grid">
+<section id="tournaments">
+  <h2>Tournaments</h2>
+  <div class="cards">
     <div class="card">
-      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Team Member">
-      <h3>Daniel Okoro</h3>
-      <p><strong>Lead IT Engineer</strong></p>
-      <p>
-        Oversees IT infrastructure, system maintenance, and enterprise
-        technical support for clients.
-      </p>
+      <h3>Weekly Blitz</h3>
+      <p>Fast-paced matches where players can pay to enter and compete for the final prize.</p>
     </div>
-
     <div class="card">
-      <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Team Member">
-      <h3>Aisha Bello</h3>
-      <p><strong>Network & Security Specialist</strong></p>
-      <p>
-        Responsible for network design, security implementation,
-        surveillance systems, and access control solutions.
-      </p>
+      <h3>Monthly Grandmaster</h3>
+      <p>Subscribe to this tournament and compete for higher stakes prizes or pair and play for double rewards.</p>
     </div>
-
     <div class="card">
-      <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Team Member">
-      <h3>Michael Chen</h3>
-      <p><strong>Embedded Systems Engineer</strong></p>
-      <p>
-        Designs and maintains embedded systems including GPS tracking,
-        IoT devices, and custom hardware controllers.
-      </p>
-    </div>
-
-    <div class="card">
-      <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Team Member">
-      <h3>Sophia Martinez</h3>
-      <p><strong>Technical Support Coordinator</strong></p>
-      <p>
-        Manages client support requests, service scheduling, and ensures
-        fast response and customer satisfaction.
-      </p>
+      <h3>Special Events</h3>
+      <p>Join unique themed tournaments. Pay via Mobile Money or Airtel Money to participate and win exclusive prizes.</p>
     </div>
   </div>
 </section>
 
-<section id="certifications">
-  <h2>Certifications & Technology Partners</h2>
-
-  <div class="grid">
-    <div class="card" style="text-align:center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" style="height:60px;object-fit:contain">
-      <p>Microsoft Technology Partner</p>
+<section id="lessons">
+  <h2>Chess Lessons</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Beginner Lessons</h3>
+      <p>Learn the basics and start playing confidently.</p>
     </div>
-
-    <div class="card" style="text-align:center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Cisco_logo_blue_2016.svg" alt="Cisco" style="height:60px;object-fit:contain">
-      <p>Cisco Networking Solutions</p>
+    <div class="card">
+      <h3>Advanced Strategies</h3>
+      <p>Sharpen your tactics and endgame skills with expert guidance.</p>
     </div>
-
-    <div class="card" style="text-align:center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" style="height:60px;object-fit:contain">
-      <p>Google Cloud & IoT Ecosystem</p>
-    </div>
-
-    <div class="card" style="text-align:center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Hikvision_logo.svg" alt="Hikvision" style="height:60px;object-fit:contain">
-      <p>Surveillance & Security Systems</p>
+    <div class="card">
+      <h3>Mentorship</h3>
+      <p>Connect with professional coaches to level up your game.</p>
     </div>
   </div>
 </section>
 
-
-<section id="embedded">
-<h2>Embedded System Solutions</h2>
-<div class="grid">
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7">
-    <h3>GPS Vehicle Tracking</h3>
-    <p>
-      Real-time vehicle location, route history, speed monitoring, and theft prevention
-      for fleets and private vehicles.
-    </p>
-  </div>
-
-  <div class="card">
-    <img src="https://images.unsplash.com/photo-1581092919531-7c9c1a1a1b8a">
-    <h3>Surveillance Camera Systems</h3>
-    <p>
-      High-definition CCTV and IP camera systems with remote access, recording,
-      and professional installation for businesses and homes.
-    </p>
-  </div>
-</div>
-</section>
-
-<section id="pricing">
-<h2>Service Plans</h2>
-<div class="grid">
-  <div class="card">
-    <h3>Basic</h3>
-    <p class="price">$99 / month</p>
-    <p>PC maintenance<br>Software updates<br>Email support</p>
-  </div>
-  <div class="card">
-    <h3>Business</h3>
-    <p class="price">$249 / month</p>
-    <p>Full IT support<br>Network management<br>Priority response</p>
-  </div>
-  <div class="card">
-    <h3>Enterprise</h3>
-    <p class="price">Custom</p>
-    <p>Embedded systems<br>Dedicated engineer<br>24/7 monitoring</p>
-  </div>
-</div>
+<section id="demo">
+  <h2>Play a Quick Demo</h2>
+  <p style="text-align:center;">Try a simple interactive chessboard below:</p>
+  <div id="demoChess" class="chessboard"></div>
 </section>
 
 <section id="contact">
-<h2>Contact Us</h2>
-<p style="text-align:center">Contact us via WhatsApp or Email for fast response.</p>
+  <h2>Contact Us</h2>
+  <p style="text-align:center;">Partner with us, invest, or get early access!</p>
+  <div style="text-align:center;">
+    <a href="mailto:info@chessproonline.com" class="btn">Email Us</a>
+  </div>
 </section>
 
 <footer>
-<p>© 2026 TechCare IT Solutions | GitHub Pages Ready</p>
+  <p>&copy; 2026 ChessPro Online. All rights reserved.</p>
 </footer>
 
-<a class="float whatsapp" href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
-<a class="float email" href="mailto:info@techcareit.com">Email</a>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard.min.css" />
 <script>
-function toggleMenu(){
-  const m=document.getElementById("menu");
-  m.style.display=m.style.display==="flex"?"none":"flex";
-}
-function toggleDark(){
-  document.body.classList.toggle("dark");
-}
-const cards=document.querySelectorAll(".card");
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(e=>e.isIntersecting&&e.target.classList.add("show"));
-},{threshold:0.2});
-cards.forEach(c=>observer.observe(c));
+  var board = Chessboard('demoChess', {
+    draggable: true,
+    position: 'start'
+  });
 </script>
 
 </body>
